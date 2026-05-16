@@ -1,7 +1,7 @@
 app_name = "arm_hr"
-app_title = "human resource administration and management"
+app_title = "HR_ARM"
 app_publisher = "Sync"
-app_description = "complete human resource administration and management with advance reports and insights "
+app_description = "complete HR_ARM with advance reports and insights "
 app_email = "nafaelhadi@gmail.com"
 app_license = "mit"
 
@@ -15,7 +15,7 @@ app_license = "mit"
 # 	{
 # 		"name": "arm_hr",
 # 		"logo": "/assets/arm_hr/logo.png",
-# 		"title": "human resource administration and management",
+# 		"title": "HR_ARM",
 # 		"route": "/arm_hr",
 # 		"has_permission": "arm_hr.api.permission.has_app_permission"
 # 	}
@@ -246,4 +246,38 @@ app_license = "mit"
 # ------------
 # List of apps whose translatable strings should be excluded from this app's translations.
 # ignore_translatable_strings_from = []
+
+fixtures = [
+    {
+        "dt": "Custom Field",
+        "filters": [
+            ["dt", "in", ["Company", "Department", "Designation", "Employee", "Terms and Conditions", "Timesheet", "Project", "Task"]]
+        ]
+    },
+    {
+        "dt": "Property Setter",
+        "filters": [
+            ["doc_type", "in", ["Employee", "Employee Documents", "Salary Slip"]]
+        ]
+    },
+    {
+        "dt": "Workspace",
+        "filters": [
+            ["name", "in", ["الموارد البشرية", "شؤون الموطفين", "الرواتب والسلف", "ادارة الوقت والعمليات"]]
+        ]
+    },
+    {
+        "dt": "Client Script",
+        "filters": [
+            ["name", "in", ["employee documents status automation", "Quick Add Document Button"]]
+        ]
+    },
+    {
+        "dt": "Custom HTML Block",
+        "filters": [
+            ["name", "in", ["ZKTeco_status", "ARM-Welcome card"]]
+        ]
+    }
+]
+
 

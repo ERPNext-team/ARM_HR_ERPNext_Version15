@@ -1,0 +1,24 @@
+[
+ {
+  "docstatus": 0,
+  "doctype": "Client Script",
+  "dt": "Employee",
+  "enabled": 1,
+  "modified": "2026-05-08 22:40:48.749765",
+  "module": "HR",
+  "name": "Quick Add Document Button",
+  "script": "frappe.ui.form.on('Employee', {\r\n    refresh: function(frm) {\r\n        \r\n        // الخيار الأول: إضافة وثيقة جديدة\r\n        frm.add_custom_button(__('إضافة وثيقة جديدة'), function() {\r\n            frappe.new_doc('Employee Documents', {\r\n                employee: frm.doc.name\r\n            });\r\n        }, __('إدارة الوثائق')); // \"إدارة الوثائق\" هو اسم القائمة المنسدلة\r\n\r\n        // الخيار الثاني: عرض الوثائق الموجودة\r\n        frm.add_custom_button(__('عرض وثائق الموظف'), function() {\r\n            // هذا الأمر يفلتر قائمة الوثائق باسم الموظف الحالي ويفتحها\r\n            frappe.route_options = {\r\n                \"employee\": frm.doc.name\r\n            };\r\n            frappe.set_route(\"List\", \"Employee Documents\");\r\n        }, __('إدارة الوثائق'));\r\n\r\n    }\r\n});",
+  "view": "Form"
+ },
+ {
+  "docstatus": 0,
+  "doctype": "Client Script",
+  "dt": "Employee Documents",
+  "enabled": 1,
+  "modified": "2026-05-08 23:50:02.119102",
+  "module": "HR",
+  "name": "employee documents status automation",
+  "script": "frappe.ui.form.on('Employee Documents', {\r\n    refresh: function(frm) {\r\n        apply_smart_status(frm);\r\n    },\r\n    expiry_date: function(frm) {\r\n        apply_smart_status(frm);\r\n    }\r\n});\r\n\r\nfunction apply_smart_status(frm) {\r\n    if (frm.doc.expiry_date) {\r\n        var today = frappe.datetime.get_today();\r\n        \r\n        if (frm.doc.expiry_date < today) {\r\n            // سيغير القيمة في الخلفية ويظهر اللون الأحمر في الأعلى تلقائياً\r\n            frm.set_value('status', 'منتهي');\r\n        } else {\r\n            // سيظهر اللون الأخضر في الأعلى تلقائياً\r\n            frm.set_value('status', 'ساري');\r\n        }\r\n    }\r\n}",
+  "view": "Form"
+ }
+]

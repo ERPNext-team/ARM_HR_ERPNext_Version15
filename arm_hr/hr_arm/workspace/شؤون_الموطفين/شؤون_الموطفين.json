@@ -1,0 +1,219 @@
+{
+ "charts": [
+  {
+   "chart_name": "Employees by Type",
+   "label": "\u062a\u0648\u0632\u064a\u0639 \u0627\u0644\u0645\u0648\u0638\u0641\u064a\u0646 \u062d\u0633\u0628 \u0646\u0648\u0639 \u0627\u0644\u062a\u0648\u0638\u064a\u0641"
+  }
+ ],
+ "content": "[{\"id\":\"Z-Q_jxqEAu\",\"type\":\"number_card\",\"data\":{\"number_card_name\":\"\u0627\u062c\u0645\u0627\u0644\u064a \u0627\u0644\u0642\u0648\u0629 \u0627\u0644\u0639\u0627\u0645\u0644\u0629\",\"col\":4}},{\"id\":\"h3jpyKoaIM\",\"type\":\"number_card\",\"data\":{\"number_card_name\":\"\u0648\u062b\u0627\u0626\u0642 \u0645\u0646\u062a\u0647\u064a\u0629\",\"col\":4}},{\"id\":\"dLu8h02EP7\",\"type\":\"number_card\",\"data\":{\"number_card_name\":\"\u0645\u0648\u0638\u0641\u064a\u0646 \u062a\u062d\u062a \u0627\u0644\u062a\u0647\u064a\u0626\u0629\",\"col\":4}},{\"id\":\"msLhw9xkJA\",\"type\":\"chart\",\"data\":{\"chart_name\":\"\u062a\u0648\u0632\u064a\u0639 \u0627\u0644\u0645\u0648\u0638\u0641\u064a\u0646 \u062d\u0633\u0628 \u0646\u0648\u0639 \u0627\u0644\u062a\u0648\u0638\u064a\u0641\",\"col\":12}},{\"id\":\"D6_Vt_W0wr\",\"type\":\"spacer\",\"data\":{\"col\":12}},{\"id\":\"5Bkx-4TCUF\",\"type\":\"header\",\"data\":{\"text\":\"<span class=\\\"h4\\\"><b>\u0627\u062e\u062a\u0635\u0627\u0631\u0627\u062a</b></span>\",\"col\":12}},{\"id\":\"fBtln9qCVn\",\"type\":\"shortcut\",\"data\":{\"shortcut_name\":\"\u0627\u0636\u0627\u0641\u0629 \u0645\u0648\u0638\u0641 \u062c\u062f\u064a\u062f\",\"col\":3}},{\"id\":\"1m3ojKbGaE\",\"type\":\"shortcut\",\"data\":{\"shortcut_name\":\"\u0628\u062f\u0621 \u062a\u0647\u064a\u0626\u0629 \u0645\u0648\u0638\u0641\",\"col\":3}},{\"id\":\"7Hg_jURcBM\",\"type\":\"shortcut\",\"data\":{\"shortcut_name\":\"\u0627\u0636\u0627\u0641\u0629 \u0648\u062b\u064a\u0642\u0629 \u0645\u0648\u0638\u0641\",\"col\":3}},{\"id\":\"KJ-hfyOOYA\",\"type\":\"shortcut\",\"data\":{\"shortcut_name\":\"\u0628\u062f\u0623 \u0627\u062e\u0644\u0627\u0621 \u062e\u062f\u0645\u0627\u062a\",\"col\":3}},{\"id\":\"UPh9PQ10dA\",\"type\":\"spacer\",\"data\":{\"col\":12}},{\"id\":\"I6zsFVCaV8\",\"type\":\"card\",\"data\":{\"card_name\":\"\u0627\u0644\u0639\u0645\u0644\u064a\u0627\u062a\",\"col\":4}},{\"id\":\"wZZQFCnsTL\",\"type\":\"card\",\"data\":{\"card_name\":\"\u0627\u0644\u0627\u0639\u062f\u0627\u062f\u0627\u062a\",\"col\":4}},{\"id\":\"WPX3DbEwh0\",\"type\":\"card\",\"data\":{\"card_name\":\"\u062a\u0642\u0627\u0631\u064a\u0631\",\"col\":4}}]",
+ "creation": "2026-05-12 12:29:03.245904",
+ "custom_blocks": [],
+ "docstatus": 0,
+ "doctype": "Workspace",
+ "for_user": "",
+ "hide_custom": 0,
+ "icon": "share",
+ "idx": 0,
+ "indicator_color": "green",
+ "is_hidden": 0,
+ "label": "\u0634\u0624\u0648\u0646 \u0627\u0644\u0645\u0648\u0637\u0641\u064a\u0646",
+ "links": [
+  {
+   "hidden": 0,
+   "is_query_report": 0,
+   "label": "\u062a\u0642\u0627\u0631\u064a\u0631",
+   "link_count": 3,
+   "link_type": "DocType",
+   "onboard": 0,
+   "type": "Card Break"
+  },
+  {
+   "hidden": 0,
+   "is_query_report": 1,
+   "label": "\u0633\u062c\u0644 \u0627\u0644\u0645\u0648\u0638\u0641\u064a\u0646 \u0627\u0644\u0639\u0627\u0645 ",
+   "link_count": 0,
+   "link_to": "Employee Analytics",
+   "link_type": "Report",
+   "onboard": 0,
+   "type": "Link"
+  },
+  {
+   "hidden": 0,
+   "is_query_report": 0,
+   "label": "\u062a\u0642\u0631\u064a\u0631 \u0627\u0644\u0648\u062b\u0627\u0626\u0642 \u0627\u0644\u0645\u0646\u062a\u0647\u064a\u0629",
+   "link_count": 0,
+   "link_to": "employee expired document",
+   "link_type": "Report",
+   "onboard": 0,
+   "report_ref_doctype": "Employee Documents",
+   "type": "Link"
+  },
+  {
+   "hidden": 0,
+   "is_query_report": 1,
+   "label": "\u062a\u0642\u0631\u064a\u0631 \u0631\u0635\u064a\u062f \u0627\u062c\u0627\u0632\u0627\u062a \u0627\u0644\u0645\u0648\u0638\u0641",
+   "link_count": 0,
+   "link_to": "Employee Leave Balance Summary",
+   "link_type": "Report",
+   "onboard": 0,
+   "type": "Link"
+  },
+  {
+   "hidden": 0,
+   "is_query_report": 0,
+   "label": "\u0627\u0644\u0627\u0639\u062f\u0627\u062f\u0627\u062a",
+   "link_count": 3,
+   "link_type": "DocType",
+   "onboard": 0,
+   "type": "Card Break"
+  },
+  {
+   "hidden": 0,
+   "is_query_report": 0,
+   "label": "\u0642\u0648\u0627\u0644\u0628 \u062a\u0647\u064a\u0626\u0629 \u0627\u0644\u0645\u0648\u0638\u0641\u064a\u0646",
+   "link_count": 0,
+   "link_to": "Employee Onboarding",
+   "link_type": "DocType",
+   "onboard": 0,
+   "type": "Link"
+  },
+  {
+   "hidden": 0,
+   "is_query_report": 0,
+   "label": "\u0642\u0648\u0627\u0644\u0628 \u0627\u0646\u0647\u0627\u0621 \u0627\u0644\u062e\u062f\u0645\u0627\u062a",
+   "link_count": 0,
+   "link_to": "Employee Separation Template",
+   "link_type": "DocType",
+   "onboard": 0,
+   "type": "Link"
+  },
+  {
+   "hidden": 0,
+   "is_query_report": 0,
+   "label": "\u0627\u0646\u0648\u0627\u0639 \u0627\u0644\u0645\u0648\u0638\u0641\u064a\u0646",
+   "link_count": 0,
+   "link_to": "Employment Type",
+   "link_type": "DocType",
+   "onboard": 0,
+   "type": "Link"
+  },
+  {
+   "hidden": 0,
+   "is_query_report": 0,
+   "label": "\u0627\u0644\u0639\u0645\u0644\u064a\u0627\u062a",
+   "link_count": 5,
+   "link_type": "DocType",
+   "onboard": 0,
+   "type": "Card Break"
+  },
+  {
+   "hidden": 0,
+   "is_query_report": 0,
+   "label": "\u0642\u0627\u0626\u0645\u0629 \u0627\u0644\u0645\u0648\u0638\u0641\u064a\u0646",
+   "link_count": 0,
+   "link_to": "Employee",
+   "link_type": "DocType",
+   "onboard": 0,
+   "type": "Link"
+  },
+  {
+   "hidden": 0,
+   "is_query_report": 0,
+   "label": "\u0648\u062b\u0627\u0626\u0642 \u0627\u0644\u0645\u0648\u0638\u0641\u064a\u0646",
+   "link_count": 0,
+   "link_to": "Employee Documents",
+   "link_type": "DocType",
+   "onboard": 0,
+   "type": "Link"
+  },
+  {
+   "hidden": 0,
+   "is_query_report": 0,
+   "label": "\u0637\u0644\u0628\u0627\u062a \u0627\u0644\u062a\u0648\u0638\u064a\u0641",
+   "link_count": 0,
+   "link_to": "Job Applicant",
+   "link_type": "DocType",
+   "onboard": 0,
+   "type": "Link"
+  },
+  {
+   "hidden": 0,
+   "is_query_report": 0,
+   "label": "\u062a\u0647\u064a\u0626\u0629 \u0627\u0644\u0645\u0648\u0638\u0641\u064a\u0646 \u0627\u0644\u062c\u062f\u062f",
+   "link_count": 0,
+   "link_to": "Employee Onboarding",
+   "link_type": "DocType",
+   "onboard": 0,
+   "type": "Link"
+  },
+  {
+   "hidden": 0,
+   "is_query_report": 0,
+   "label": "\u0627\u0646\u0647\u0627\u0621 \u062e\u062f\u0645\u0627\u062a",
+   "link_count": 0,
+   "link_to": "Employee Separation",
+   "link_type": "DocType",
+   "onboard": 0,
+   "type": "Link"
+  }
+ ],
+ "modified": "2026-05-17 01:17:09.658716",
+ "modified_by": "Administrator",
+ "module": "HR_ARM",
+ "name": "\u0634\u0624\u0648\u0646 \u0627\u0644\u0645\u0648\u0637\u0641\u064a\u0646",
+ "number_cards": [
+  {
+   "label": "\u0627\u062c\u0645\u0627\u0644\u064a \u0627\u0644\u0642\u0648\u0629 \u0627\u0644\u0639\u0627\u0645\u0644\u0629",
+   "number_card_name": "Total Employees"
+  },
+  {
+   "label": "\u0648\u062b\u0627\u0626\u0642 \u0645\u0646\u062a\u0647\u064a\u0629",
+   "number_card_name": "employee expired documents"
+  },
+  {
+   "label": "\u0645\u0648\u0638\u0641\u064a\u0646 \u062a\u062d\u062a \u0627\u0644\u062a\u0647\u064a\u0626\u0629",
+   "number_card_name": "Onboardings (This Month)"
+  }
+ ],
+ "owner": "Administrator",
+ "parent_page": "\u0627\u0644\u0645\u0648\u0627\u0631\u062f \u0627\u0644\u0628\u0634\u0631\u064a\u0629",
+ "public": 1,
+ "quick_lists": [],
+ "roles": [],
+ "sequence_id": 39.0,
+ "shortcuts": [
+  {
+   "color": "Grey",
+   "doc_view": "New",
+   "label": "\u0627\u0636\u0627\u0641\u0629 \u0645\u0648\u0638\u0641 \u062c\u062f\u064a\u062f",
+   "link_to": "Employee",
+   "stats_filter": "[]",
+   "type": "DocType"
+  },
+  {
+   "color": "Grey",
+   "doc_view": "New",
+   "label": "\u0628\u062f\u0623 \u0627\u062e\u0644\u0627\u0621 \u062e\u062f\u0645\u0627\u062a",
+   "link_to": "Employee Separation",
+   "stats_filter": "[]",
+   "type": "DocType"
+  },
+  {
+   "color": "Grey",
+   "doc_view": "New",
+   "label": "\u0628\u062f\u0621 \u062a\u0647\u064a\u0626\u0629 \u0645\u0648\u0638\u0641",
+   "link_to": "Employee Onboarding",
+   "stats_filter": "[]",
+   "type": "DocType"
+  },
+  {
+   "color": "Grey",
+   "doc_view": "New",
+   "label": "\u0627\u0636\u0627\u0641\u0629 \u0648\u062b\u064a\u0642\u0629 \u0645\u0648\u0638\u0641",
+   "link_to": "Employee Documents",
+   "stats_filter": "[]",
+   "type": "DocType"
+  }
+ ],
+ "title": "\u0634\u0624\u0648\u0646 \u0627\u0644\u0645\u0648\u0637\u0641\u064a\u0646"
+}
