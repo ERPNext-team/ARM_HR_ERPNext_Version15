@@ -20,8 +20,8 @@
   "is_hidden": 0,
   "label": "الموارد البشرية",
   "links": [],
-  "modified": "2026-05-15 23:23:08.778787",
-  "module": null,
+  "modified": "2026-05-17 01:15:58.584859",
+  "module": "HR_ARM",
   "name": "الموارد البشرية",
   "number_cards": [
    {
@@ -407,8 +407,8 @@
     "type": "Link"
    }
   ],
-  "modified": "2026-05-15 23:20:49.652473",
-  "module": null,
+  "modified": "2026-05-17 01:17:09.658716",
+  "module": "HR_ARM",
   "name": "شؤون الموطفين",
   "number_cards": [
    {
@@ -785,8 +785,8 @@
     "type": "Link"
    }
   ],
-  "modified": "2026-05-17 00:40:29.938913",
-  "module": null,
+  "modified": "2026-05-17 01:16:36.706118",
+  "module": "HR_ARM",
   "name": "ادارة الوقت والعمليات",
   "number_cards": [
    {
@@ -1109,8 +1109,8 @@
     "type": "Link"
    }
   ],
-  "modified": "2026-05-15 23:20:28.821491",
-  "module": null,
+  "modified": "2026-05-17 01:17:19.941681",
+  "module": "HR_ARM",
   "name": "الرواتب والسلف",
   "number_cards": [],
   "parent_page": "الموارد البشرية",

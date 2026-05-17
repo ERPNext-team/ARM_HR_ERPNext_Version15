@@ -277,6 +277,24 @@ fixtures = [
         "filters": [
             ["name", "in", ["ZKTeco_status", "ARM-Welcome card"]]
         ]
+    },
+    {
+        "dt": "Number Card",
+        "filters": [
+            ["name", "in", ["الحضور اليومي", "سجلات العمل للاعتماد", "عدد الموظفين المكلفين اليوم", "وثائق متهية", "اجمالي القوة العاملة", "طلبات اجازة معلقة", "موظفين تحت التهيئة", "وثائق منتهية"]]
+        ]
+    },
+    {
+        "dt": "Dashboard Chart",
+        "filters": [
+            ["name", "in", ["الحضور اليومي", "قيمة المرتبات المصروفة شهريا", "توزيع الموظفين حسب نوع التوظيف"]]
+        ]
+    },
+    {
+        "dt": "Report",
+        "filters": [
+            ["name", "in", ["Monthly Attendance Sheet", "Employee Analytics", "Employee Leave Balance Summary", "Salary Register", "employee expired document"]]
+        ]
     }
 ]
 
