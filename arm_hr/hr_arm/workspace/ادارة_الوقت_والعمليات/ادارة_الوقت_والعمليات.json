@@ -5,8 +5,8 @@
    "label": "\u0627\u0644\u062d\u0636\u0648\u0631 \u0627\u0644\u064a\u0648\u0645\u064a"
   }
  ],
- "content": "[{\"id\": \"eCGx4gcIpw\", \"type\": \"chart\", \"data\": {\"chart_name\": \"\\u0627\\u0644\\u062d\\u0636\\u0648\\u0631 \\u0627\\u0644\\u064a\\u0648\\u0645\\u064a\", \"col\": 12}}, {\"id\": \"o0h7dnkz0J\", \"type\": \"number_card\", \"data\": {\"number_card_name\": \"\\u0637\\u0644\\u0628\\u0627\\u062a \\u0627\\u062c\\u0627\\u0632\\u0629 \\u0645\\u0639\\u0644\\u0642\\u0629\", \"col\": 4}}, {\"id\": \"saLnF4Eqv8\", \"type\": \"number_card\", \"data\": {\"number_card_name\": \"time sheet\", \"col\": 4}}, {\"id\": \"bDt_fv39uE\", \"type\": \"number_card\", \"data\": {\"number_card_name\": \"shift assignment\", \"col\": 4}}, {\"id\": \"5-RN4XK9Fq\", \"type\": \"spacer\", \"data\": {\"col\": 12}}, {\"id\": \"_6BsTAtGHT\", \"type\": \"header\", \"data\": {\"text\": \"<span class=\\\"h4\\\"><b>\\u0627\\u062e\\u062a\\u0635\\u0627\\u0631\\u0627\\u062a</b></span>\", \"col\": 12}}, {\"id\": \"0P_qzCynTx\", \"type\": \"spacer\", \"data\": {\"col\": 12}}, {\"id\": \"9KoSMbRPB4\", \"type\": \"shortcut\", \"data\": {\"shortcut_name\": \"\\u062a\\u0633\\u062c\\u064a\\u0644 \\u062d\\u0636\\u0648\\u0631 \\\\ \\u0627\\u0646\\u0635\\u0631\\u0627\\u0641\", \"col\": 3}}, {\"id\": \"oMWqDoulzU\", \"type\": \"shortcut\", \"data\": {\"shortcut_name\": \" \\u0637\\u0644\\u0628\\u0627\\u062a \\u0627\\u0644\\u0627\\u062c\\u0627\\u0632\\u0629 \", \"col\": 3}}, {\"id\": \"guNVhi2tnP\", \"type\": \"shortcut\", \"data\": {\"shortcut_name\": \"\\u0633\\u062c\\u0644 \\u0627\\u0644\\u0639\\u0645\\u0644\", \"col\": 3}}, {\"id\": \"DPE8KTU3GY\", \"type\": \"shortcut\", \"data\": {\"shortcut_name\": \"\\u062a\\u0643\\u0644\\u064a\\u0641 \\u0645\\u0624\\u0642\\u062a\", \"col\": 3}}, {\"id\": \"fO8uS33SSL\", \"type\": \"spacer\", \"data\": {\"col\": 12}}, {\"id\": \"vTfT_gxj53\", \"type\": \"card\", \"data\": {\"card_name\": \"\\u0627\\u0644\\u0639\\u0645\\u0644\\u064a\\u0627\\u062a\", \"col\": 4}}, {\"id\": \"kO6Gp6bgJy\", \"type\": \"card\", \"data\": {\"card_name\": \"\\u0627\\u0644\\u0627\\u0639\\u062f\\u0627\\u062f\\u0627\\u062a\", \"col\": 4}}, {\"id\": \"76LHnVRA9K\", \"type\": \"card\", \"data\": {\"card_name\": \"\\u0627\\u0644\\u062a\\u0642\\u0627\\u0631\\u064a\\u0631\", \"col\": 4}}]",
- "creation": "2026-05-12 13:15:18.573128",
+ "content": "[{\"id\":\"eCGx4gcIpw\",\"type\":\"chart\",\"data\":{\"chart_name\":\"\u0627\u0644\u062d\u0636\u0648\u0631 \u0627\u0644\u064a\u0648\u0645\u064a\",\"col\":12}},{\"id\":\"o0h7dnkz0J\",\"type\":\"number_card\",\"data\":{\"number_card_name\":\"\u0637\u0644\u0628\u0627\u062a \u0627\u062c\u0627\u0632\u0629 \u0645\u0639\u0644\u0642\u0629\",\"col\":4}},{\"id\":\"5-RN4XK9Fq\",\"type\":\"spacer\",\"data\":{\"col\":12}},{\"id\":\"_6BsTAtGHT\",\"type\":\"header\",\"data\":{\"text\":\"<span class=\\\"h4\\\"><b>\u0627\u062e\u062a\u0635\u0627\u0631\u0627\u062a</b></span>\",\"col\":12}},{\"id\":\"0P_qzCynTx\",\"type\":\"spacer\",\"data\":{\"col\":12}},{\"id\":\"9KoSMbRPB4\",\"type\":\"shortcut\",\"data\":{\"shortcut_name\":\"\u062a\u0633\u062c\u064a\u0644 \u062d\u0636\u0648\u0631 \\\\ \u0627\u0646\u0635\u0631\u0627\u0641\",\"col\":3}},{\"id\":\"oMWqDoulzU\",\"type\":\"shortcut\",\"data\":{\"shortcut_name\":\" \u0637\u0644\u0628\u0627\u062a \u0627\u0644\u0627\u062c\u0627\u0632\u0629 \",\"col\":3}},{\"id\":\"guNVhi2tnP\",\"type\":\"shortcut\",\"data\":{\"shortcut_name\":\"\u0633\u062c\u0644 \u0627\u0644\u0639\u0645\u0644\",\"col\":3}},{\"id\":\"DPE8KTU3GY\",\"type\":\"shortcut\",\"data\":{\"shortcut_name\":\"\u062a\u0643\u0644\u064a\u0641 \u0645\u0624\u0642\u062a\",\"col\":3}},{\"id\":\"fO8uS33SSL\",\"type\":\"spacer\",\"data\":{\"col\":12}},{\"id\":\"E3tSG-L5wi\",\"type\":\"card\",\"data\":{\"card_name\":\"\u0627\u0644\u0639\u0645\u0644\u064a\u0627\u062a\",\"col\":4}},{\"id\":\"1814xV_AMC\",\"type\":\"card\",\"data\":{\"card_name\":\"\u0627\u0644\u062a\u0642\u0627\u0631\u064a\u0631\",\"col\":4}},{\"id\":\"cZeN33O2R_\",\"type\":\"card\",\"data\":{\"card_name\":\"\u0627\u0644\u0627\u0639\u062f\u0627\u062f\u0627\u062a \",\"col\":4}}]",
+ "creation": "2026-11-19 11:22:21.150381",
  "custom_blocks": [],
  "docstatus": 0,
  "doctype": "Workspace",
@@ -15,9 +15,40 @@
  "icon": "milestone",
  "idx": 0,
  "indicator_color": "green",
- "is_hidden": 0,
+ "is_hidden": 1,
  "label": "\u0627\u062f\u0627\u0631\u0629 \u0627\u0644\u0648\u0642\u062a \u0648\u0627\u0644\u0639\u0645\u0644\u064a\u0627\u062a",
  "links": [
+  {
+   "hidden": 0,
+   "is_query_report": 1,
+   "label": "\u062a\u0642\u0631\u064a\u0631 \u0627\u0644\u062d\u0636\u0648\u0631 \u0627\u0644\u0634\u0647\u0631\u064a",
+   "link_count": 0,
+   "link_to": "Monthly Attendance Sheet",
+   "link_type": "Report",
+   "onboard": 0,
+   "type": "Link"
+  },
+  {
+   "hidden": 0,
+   "is_query_report": 1,
+   "label": "\u0631\u0635\u064a\u062f \u0627\u062c\u0627\u0632\u0627\u062a \u0627\u0644\u0645\u0648\u0638\u0641\u064a\u0646",
+   "link_count": 0,
+   "link_to": "Employee Leave Balance Summary",
+   "link_type": "Report",
+   "onboard": 0,
+   "type": "Link"
+  },
+  {
+   "hidden": 0,
+   "is_query_report": 0,
+   "label": "\u062a\u0642\u0631\u064a\u0631 \u0627\u0644\u0645\u0633\u062a\u0646\u062f\u0627\u062a \u0627\u0644\u0645\u0646\u062a\u0647\u064a\u0629 ",
+   "link_count": 0,
+   "link_to": "employee expired document",
+   "link_type": "Report",
+   "onboard": 0,
+   "report_ref_doctype": "Employee Documents",
+   "type": "Link"
+  },
   {
    "hidden": 0,
    "is_query_report": 0,
@@ -30,7 +61,7 @@
   {
    "hidden": 0,
    "is_query_report": 0,
-   "label": "\u0633\u062c\u0644\u0627\u062a \u0627\u0644\u062e\u0636\u0648\u0631 \u0648 \u0627\u0644\u0627\u0646\u0635\u0631\u0627\u0641",
+   "label": "\u0633\u062c\u0644\u0627\u062a \u0627\u0644\u062d\u0636\u0648\u0631 \u0648\u0627\u0644\u0627\u0646\u0635\u0631\u0627\u0641",
    "link_count": 0,
    "link_to": "Attendance",
    "link_type": "DocType",
@@ -70,8 +101,49 @@
   {
    "hidden": 0,
    "is_query_report": 0,
-   "label": "\u0627\u0644\u0627\u0639\u062f\u0627\u062f\u0627\u062a",
-   "link_count": 4,
+   "label": "\u0627\u0644\u062a\u0642\u0627\u0631\u064a\u0631",
+   "link_count": 3,
+   "link_type": "DocType",
+   "onboard": 0,
+   "type": "Card Break"
+  },
+  {
+   "hidden": 0,
+   "is_query_report": 1,
+   "label": "\u062a\u0642\u0631\u064a\u0631 \u0627\u0644\u062d\u0636\u0648\u0631 \u0627\u0644\u0634\u0647\u0631\u064a",
+   "link_count": 0,
+   "link_to": "Monthly Attendance Sheet",
+   "link_type": "Report",
+   "onboard": 0,
+   "type": "Link"
+  },
+  {
+   "hidden": 0,
+   "is_query_report": 0,
+   "label": "\u0631\u0635\u064a\u062f \u0625\u062c\u0627\u0632\u0627\u062a \u0627\u0644\u0645\u0648\u0638\u0641\u064a\u0646",
+   "link_count": 0,
+   "link_to": "Employee Leave Balance",
+   "link_type": "Report",
+   "onboard": 0,
+   "report_ref_doctype": "Employee",
+   "type": "Link"
+  },
+  {
+   "hidden": 0,
+   "is_query_report": 0,
+   "label": "\u0627\u0644\u0645\u0633\u062a\u0646\u062f\u0627\u062a \u0627\u0644\u0645\u0646\u062a\u0647\u064a\u0629 \u0627\u0644\u0635\u0644\u0627\u062d\u064a\u0629",
+   "link_count": 0,
+   "link_to": "employee expired document",
+   "link_type": "Report",
+   "onboard": 0,
+   "report_ref_doctype": "Employee Documents",
+   "type": "Link"
+  },
+  {
+   "hidden": 0,
+   "is_query_report": 0,
+   "label": "\u0627\u0644\u0627\u0639\u062f\u0627\u062f\u0627\u062a ",
+   "link_count": 5,
    "link_type": "DocType",
    "onboard": 0,
    "type": "Card Break"
@@ -79,7 +151,7 @@
   {
    "hidden": 0,
    "is_query_report": 0,
-   "label": "\u0627\u0639\u062f\u0627\u062f \u0641\u062a\u0631\u0627\u062a \u0627\u0644\u0639\u0645\u0644 ",
+   "label": "\u0625\u0639\u062f\u0627\u062f \u0641\u062a\u0631\u0629 \u0627\u0644\u0639\u0645\u0644",
    "link_count": 0,
    "link_to": "Shift Type",
    "link_type": "DocType",
@@ -89,7 +161,7 @@
   {
    "hidden": 0,
    "is_query_report": 0,
-   "label": "\u0627\u0646\u0648\u0627\u0639 \u0627\u0644\u0627\u062c\u0627\u0632\u0627\u062a",
+   "label": "\u0623\u0646\u0648\u0627\u0639 \u0627\u0644\u0627\u062c\u0627\u0632\u0627\u062a",
    "link_count": 0,
    "link_to": "Leave Type",
    "link_type": "DocType",
@@ -109,9 +181,9 @@
   {
    "hidden": 0,
    "is_query_report": 0,
-   "label": "\u0627\u0639\u062f\u0627\u062f\u0627\u062a \u0627\u0644\u0628\u0635\u0645\u0629",
+   "label": "\u0627\u0639\u062f\u0627\u062f\u0627\u062a \u062c\u0647\u0627\u0632 \u0627\u0644\u062d\u0636\u0648\u0631 \u0648 \u0627\u0644\u0627\u0646\u0635\u0631\u0627\u0641",
    "link_count": 0,
-   "link_to": "ZKTeco Settings",
+   "link_to": "ZKTeco Biometric Settings",
    "link_type": "DocType",
    "onboard": 0,
    "type": "Link"
@@ -119,45 +191,15 @@
   {
    "hidden": 0,
    "is_query_report": 0,
-   "label": "\u0627\u0644\u062a\u0642\u0627\u0631\u064a\u0631",
-   "link_count": 3,
+   "label": "\u0627\u0639\u062f\u0627\u062f \u062c\u0644\u0628 \u0627\u0644\u0628\u064a\u0627\u0646\u0627\u062a \u0645\u0646 \u0627\u0644\u0628\u0635\u0645\u0629",
+   "link_count": 0,
+   "link_to": "ZKTeco Global",
    "link_type": "DocType",
    "onboard": 0,
-   "type": "Card Break"
-  },
-  {
-   "hidden": 0,
-   "is_query_report": 1,
-   "label": "\u062a\u0642\u0631\u064a\u0631 \u0627\u0644\u062d\u0636\u0648\u0631 \u0627\u0644\u0634\u0647\u0631\u064a",
-   "link_count": 0,
-   "link_to": "Monthly Attendance Sheet",
-   "link_type": "Report",
-   "onboard": 0,
-   "type": "Link"
-  },
-  {
-   "hidden": 0,
-   "is_query_report": 1,
-   "label": "\u0631\u0635\u064a\u062f \u0627\u062c\u0627\u0632\u0627\u062a \u0627\u0644\u0645\u0648\u0638\u0641\u064a\u0646",
-   "link_count": 0,
-   "link_to": "Employee Leave Balance Summary",
-   "link_type": "Report",
-   "onboard": 0,
-   "type": "Link"
-  },
-  {
-   "hidden": 0,
-   "is_query_report": 0,
-   "label": "\u062a\u0642\u0631\u064a\u0631 \u0627\u0644\u0645\u0633\u062a\u0646\u062f\u0627\u062a \u0627\u0644\u0645\u0646\u062a\u0647\u064a\u0629 ",
-   "link_count": 0,
-   "link_to": "employee expired document",
-   "link_type": "Report",
-   "onboard": 0,
-   "report_ref_doctype": "Employee Documents",
    "type": "Link"
   }
  ],
- "modified": "2026-05-17 13:21:44.018485",
+ "modified": "2026-12-23 03:16:22.802511",
  "modified_by": "Administrator",
  "module": "HR_ARM",
  "name": "\u0627\u062f\u0627\u0631\u0629 \u0627\u0644\u0648\u0642\u062a \u0648\u0627\u0644\u0639\u0645\u0644\u064a\u0627\u062a",
@@ -165,22 +207,18 @@
   {
    "label": "\u0637\u0644\u0628\u0627\u062a \u0627\u062c\u0627\u0632\u0629 \u0645\u0639\u0644\u0642\u0629",
    "number_card_name": "leave application"
-  },
-  {
-   "label": "\u0639\u062f\u062f \u0627\u0644\u0645\u0648\u0638\u0641\u064a\u0646 \u0627\u0644\u0645\u0643\u0644\u0641\u064a\u0646 \u0627\u0644\u064a\u0648\u0645",
-   "number_card_name": "shift assignment"
-  },
-  {
-   "label": "\u0633\u062c\u0644\u0627\u062a \u0627\u0644\u0639\u0645\u0644 \u0644\u0644\u0627\u0639\u062a\u0645\u0627\u062f",
-   "number_card_name": "time sheet"
   }
  ],
  "owner": "Administrator",
- "parent_page": "\u0627\u0644\u0645\u0648\u0627\u0631\u062f \u0627\u0644\u0628\u0634\u0631\u064a\u0629",
+ "parent_page": "",
  "public": 1,
  "quick_lists": [],
- "roles": [],
- "sequence_id": 40.0,
+ "roles": [
+  {
+   "role": "ARM maneger"
+  }
+ ],
+ "sequence_id": 33.0,
  "shortcuts": [
   {
    "color": "Grey",
